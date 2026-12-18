@@ -1,5 +1,8 @@
 # template-swift-macos
 
+[![CI](https://github.com/alliecatowo/template-swift-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/template-swift-macos/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 macOS Swift app template with CI and docs.
 
 ## Install
